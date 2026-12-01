@@ -92,7 +92,7 @@ if st.button("🎙️ Genera Analisi & Ascolta la Voce", type="primary", use_con
                     else:
                         with open(audio_file_path, "rb") as audio_file:
                             output = replicate.run(
-                                "lucataco/xtts-v2:6b50e3178cd698ca99cf088ab44d4735748b07070d302b61cede82f1376ae461",
+                                "lucataco/xtts-v2",
                                 input={
                                     "text": testo_risposta[:1200],
                                     "speaker": audio_file,
