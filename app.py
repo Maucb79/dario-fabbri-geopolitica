@@ -56,8 +56,7 @@ def scarica_articoli_domino():
 st.title("🌍 Parla con Dario Fabbri")
 st.markdown("##### Analisi di Geopolitica Umana e psicologia collettiva delle nazioni")
 
-domanda = st.text_area("✍️ Fai una domanda a Dario Fabbri:", placeholder="Es: Sviscera le cause profonde del mutamento di postura degli Stati Uniti...", lines=4)
-
+domanda = st.text_area("✍️ Fai una domanda a Dario Fabbri:", placeholder="Es: Sviscera le cause profonde del mutamento di postura degli Stati Uniti...", height=120)
 if st.button("🎙️ Genera Analisi & Ascolta la Voce", type="primary", use_container_width=True):
     if not domanda.strip():
         st.warning("Inserisci una domanda per iniziare.")
